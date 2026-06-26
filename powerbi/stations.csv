@@ -1,0 +1,239 @@
+﻿StationId,Station,Line,Lon,Lat,FareZone
+900043172,U Blissestr./Uhlandstr. (Berlin),U1,13.32249,52.48648,B
+900023203,U Kurfürstendamm (Berlin),U1,13.33142,52.50376,A
+900056101,U Wittenbergplatz (Berlin),U1,13.34256,52.50211,A
+900056102,U Nollendorfplatz (Berlin),U1,13.35383,52.49965,A
+900005201,U Kurfürstenstr. (Berlin),U1,13.36286,52.49978,A
+900017103,U Gleisdreieck (Berlin),U1,13.3743,52.49958,A
+900017104,U Möckernbrücke (Berlin),U1,13.38326,52.49894,A
+900012103,U Hallesches Tor (Berlin),U1,13.39176,52.49778,A
+900013103,U Prinzenstr. (Berlin),U1,13.40655,52.49833,A
+900013102,U Kottbusser Tor (Berlin),U1,13.41775,52.49904,A
+900014101,U Görlitzer Bahnhof (Berlin),U1,13.42714,52.49914,A
+900014102,U Schlesisches Tor (Berlin),U1,13.4418,52.50115,A
+900120004,S+U Warschauer Str. (Berlin),U1,13.44916,52.50577,A
+900130002,S+U Pankow (Berlin),U2,13.41228,52.56728,A
+900130011,U Vinetastr. (Berlin),U2,13.41377,52.55951,A
+900110001,S+U Schönhauser Allee (Berlin),U2,13.41514,52.54934,A
+900110006,U Eberswalder Str. (Berlin),U2,13.41216,52.54102,A
+900110005,U Senefelderplatz (Berlin),U2,13.41263,52.53262,A
+900100016,U Rosa-Luxemburg-Platz (Berlin),U2,13.41009,52.52853,A
+900100003,S+U Alexanderplatz Bhf (Berlin),U2,13.41127,52.52151,A
+900100015,U Klosterstr. (Berlin),U2,13.41245,52.51723,A
+900100013,U Spittelmarkt (Berlin),U2,13.40203,52.51141,A
+900100012,U Hausvogteiplatz (Berlin),U2,13.39535,52.51336,A
+900100011,U Stadtmitte (Berlin),U2,13.38972,52.51149,A
+900140021,Rennbahnstraße/Roelckestraße (Berlin),U2,13.45689,52.5611,A
+900100020,S+U Potsdamer Platz Bhf (Berlin),U2,13.37655,52.50935,A
+900056104,U Bülowstr. (Berlin),U2,13.36246,52.49762,A
+900023201,S+U Zoologischer Garten Bhf (Berlin),U2,13.33271,52.50692,A
+900023101,U Ernst-Reuter-Platz (Berlin),U2,13.32258,52.51158,A
+900022201,U Deutsche Oper (Berlin),U2,13.30942,52.51183,B
+900024201,U Bismarckstr. (Berlin),U2,13.30534,52.51154,B
+900022101,U Sophie-Charlotte-Platz (Berlin),U2,13.29746,52.51097,B
+900026202,U Kaiserdamm (Berlin),U2,13.2817,52.50998,B
+900026201,U Theodor-Heuss-Platz (Berlin),U2,13.27298,52.50979,B
+900026101,U Neu-Westend (Berlin),U2,13.25991,52.51641,B
+900025203,U Olympia-Stadion (Berlin),U2,13.2505,52.51705,B
+900025202,U Ruhleben (Berlin),U2,13.2419,52.52559,B
+900023202,U Augsburger Str. (Berlin),U3,13.33646,52.50045,A
+900042101,U Spichernstr. (Berlin),U3,13.33062,52.49658,A
+900043101,U Hohenzollernplatz (Berlin),U3,13.32405,52.49383,B
+900041101,U Fehrbelliner Platz (Berlin),U3,13.31441,52.49036,B
+900045102,S+U Heidelberger Platz (Berlin),U3,13.31229,52.48012,B
+900045101,U Rüdesheimer Platz (Berlin),U3,13.31439,52.47246,B
+900051202,U Breitenbachplatz (Berlin),U3,13.30928,52.46734,B
+900051302,U Podbielskiallee (Berlin),U3,13.2952,52.46417,B
+900051303,U Dahlem-Dorf (Berlin),U3,13.29001,52.45769,B
+900051301,U Oskar-Helene-Heim (Berlin),U3,13.26891,52.45042,B
+900050282,U Onkel Toms Hütte (Berlin),U3,13.25402,52.45014,B
+900050201,U Krumme Lanke (Berlin),U3,13.24036,52.44262,B
+900055101,U Viktoria-Luise-Platz (Berlin),U4,13.34326,52.49617,A
+900055102,U Bayerischer Platz (Berlin),U4,13.34023,52.48865,A
+900054101,U Rathaus Schöneberg (Berlin),U4,13.34199,52.48333,B
+900054105,S+U Innsbrucker Platz (Berlin),U4,13.34288,52.4781,B
+900003201,S+U Berlin Hauptbahnhof,U5,13.36907,52.52561,A
+900003254,U Bundestag (Berlin),U5,13.37295,52.52011,A
+900100025,S+U Brandenburger Tor (Berlin),U5,13.38194,52.51651,A
+900100513,U Unter den Linden (Berlin),U5,13.38888,52.517,A
+900100537,U Museumsinsel (Berlin),U5,13.3992,52.51739,A
+900100045,U Rotes Rathaus (Berlin),U5,13.40706,52.51846,A
+900100017,U Schillingstr. (Berlin),U5,13.42189,52.52031,A
+900120006,U Strausberger Platz (Berlin),U5,13.43221,52.51803,A
+900120008,U Frankfurter Tor (Berlin),U5,13.45408,52.51577,A
+900120001,S+U Frankfurter Allee (Berlin),U5,13.47585,52.51358,A
+900160004,S+U Lichtenberg Bhf (Berlin),U5,13.49836,52.51068,B
+900171002,S Friedrichsfelde Ost (Berlin),U5,13.51908,52.51353,B
+900161002,U Tierpark (Berlin),U5,13.52362,52.49724,B
+900171005,U Biesdorf-Süd (Berlin),U5,13.54733,52.49952,B
+900171006,U Elsterwerdaer Platz (Berlin),U5,13.56065,52.50513,B
+900175001,S+U Wuhletal (Berlin),U5,13.57454,52.51273,B
+900175005,U Kienberg (Gärten der Welt) (Berlin),U5,13.59054,52.52848,B
+900175007,U Hellersdorf (Berlin),U5,13.60533,52.53633,B
+900175015,U Louis-Lewin-Str. (Berlin),U5,13.61971,52.53914,B
+900175010,U Hönow (Berlin),U5,13.63454,52.5381,C
+900089301,U Alt-Tegel (Berlin),U6,13.28382,52.58965,B
+900088202,U Borsigwerke (Berlin),U6,13.29012,52.58214,B
+900097101,Holzhauser Str./Schubartstr. (Berlin),U6,13.30546,52.58206,B
+900087101,U Scharnweberstr. (Berlin),U6,13.31152,52.56711,B
+900086102,U Kurt-Schumacher-Platz (Berlin),U6,13.32733,52.56348,B
+900011102,U Afrikanische Str. (Berlin),U6,13.3335,52.56086,B
+900011101,U Rehberge (Berlin),U6,13.34102,52.55667,B
+900009102,U Leopoldplatz (Berlin),U6,13.35939,52.54649,A
+900009104,S+U Wedding (Berlin),U6,13.36606,52.54273,A
+900008102,U Reinickendorfer Str. (Berlin),U6,13.36902,52.54082,A
+900100009,U Naturkundemuseum (Berlin),U6,13.38241,52.53125,A
+900100019,U Oranienburger Tor (Berlin),U6,13.38759,52.52517,A
+900100001,S+U Friedrichstr. Bhf (Berlin),U6,13.38726,52.5203,A
+900012102,U Kochstr. (Checkpoint Charlie) (Berlin),U6,13.39086,52.50668,A
+900017101,U Mehringdamm (Berlin),U6,13.38814,52.49357,A
+900017102,U Platz der Luftbrücke (Berlin),U6,13.38593,52.48487,A
+900068101,U Paradestr. (Berlin),U6,13.38673,52.47814,A
+900068201,S+U Tempelhof (Berlin),U6,13.3859,52.47057,A
+900068202,U Alt-Tempelhof (Berlin),U6,13.38579,52.46593,B
+900069271,U Ullsteinstr. (Berlin),U6,13.38477,52.45345,B
+900070101,U Westphalweg (Berlin),U6,13.38575,52.44565,B
+900070301,U Alt-Mariendorf (Berlin),U6,13.38792,52.43861,B
+900029302,S+U Rathaus Spandau (Berlin),U7,13.19984,52.53564,B
+900029301,U Altstadt Spandau (Berlin),U7,13.20676,52.53916,B
+900033101,U Zitadelle (Berlin),U7,13.21762,52.53752,B
+900034102,U Haselhorst (Berlin),U7,13.23194,52.53869,B
+900034101,U Paulsternstr. (Berlin),U7,13.24807,52.53813,B
+900036101,U Rohrdamm (Berlin),U7,13.26287,52.53691,B
+900035101,U Siemensdamm (Berlin),U7,13.27332,52.53702,B
+900018102,U Halemweg (Berlin),U7,13.28658,52.5367,B
+900018101,U Jakob-Kaiser-Platz (Berlin),U7,13.29366,52.53699,B
+900020201,S+U Jungfernheide Bhf (Berlin),U7,13.30012,52.53045,B
+900019204,U Mierendorffplatz (Berlin),U7,13.30571,52.52579,B
+900022202,U Richard-Wagner-Platz (Berlin),U7,13.30722,52.51716,B
+900024202,U Wilmersdorfer Str. (Berlin),U7,13.30678,52.50641,B
+900023302,U Adenauerplatz (Berlin),U7,13.30735,52.50009,B
+900041201,U Konstanzer Str. (Berlin),U7,13.31009,52.49357,B
+900041102,U Blissestr. (Berlin),U7,13.32055,52.48648,B
+900044201,U Berliner Str. (Berlin),U7,13.33135,52.48704,B
+900054103,U Eisenacher Str. (Berlin),U7,13.35028,52.48948,A
+900054102,U Kleistpark (Berlin),U7,13.36054,52.49068,A
+900058103,S+U Yorckstr. (Berlin),U7,13.37221,52.49236,A
+900016101,U Gneisenaustr. (Berlin),U7,13.39538,52.49125,A
+900016202,U Südstern (Berlin),U7,13.40768,52.48922,A
+900078101,U Hermannplatz (Berlin),U7,13.42472,52.48695,A
+900078102,U Rathaus Neukölln (Berlin),U7,13.43481,52.48115,A
+900078103,U Karl-Marx-Str. (Berlin),U7,13.43981,52.47643,A
+900078201,S+U Neukölln (Berlin),U7,13.44369,52.46928,B
+900080202,U Grenzallee (Berlin),U7,13.44482,52.46352,B
+900080201,U Blaschkoallee (Berlin),U7,13.44898,52.45274,B
+900080401,U Parchimer Allee (Berlin),U7,13.44997,52.4453,B
+900080402,U Britz-Süd (Berlin),U7,13.44767,52.43707,B
+900082202,U Johannisthaler Chaussee (Berlin),U7,13.45385,52.42925,B
+900082201,U Lipschitzallee (Berlin),U7,13.46311,52.42465,B
+900083102,U Wutzkyallee (Berlin),U7,13.47482,52.42315,B
+900083101,U Zwickauer Damm (Berlin),U7,13.48437,52.42303,B
+900083201,U Rudow (Berlin),U7,13.49653,52.41571,B
+900096101,S+U Wittenau (Berlin),U8,13.33552,52.59645,B
+900096410,U Rathaus Reinickendorf (Berlin),U8,13.32556,52.58822,B
+900096458,S+U Karl-Bonhoeffer-Nervenklinik (Berlin),U8,13.33292,52.57817,B
+900086160,U Lindauer Allee (Berlin),U8,13.33904,52.57539,B
+900085104,U Paracelsus-Bad (Berlin),U8,13.3473,52.57443,B
+900085203,U Residenzstr. (Berlin),U8,13.36063,52.57084,B
+900085202,U Franz-Neumann-Platz (Am Schäfersee) (Berlin),U8,13.36428,52.56386,A
+900009202,U Osloer Str. (Berlin),U8,13.37328,52.5571,A
+900009203,U Pankstr. (Berlin),U8,13.38144,52.55228,A
+900007102,S+U Gesundbrunnen Bhf (Berlin),U8,13.38837,52.54864,A
+900007103,U Voltastr. (Berlin),U8,13.39315,52.54193,A
+900007110,U Bernauer Str. (Berlin),U8,13.39623,52.53799,A
+900100023,U Rosenthaler Platz (Berlin),U8,13.4014,52.52978,A
+900100051,U Weinmeisterstr. (Berlin),U8,13.40531,52.52537,A
+900100004,S+U Jannowitzbrücke (Berlin),U8,13.41803,52.5155,A
+900100008,U Heinrich-Heine-Str. (Berlin),U8,13.41612,52.51056,A
+900013101,U Moritzplatz (Berlin),U8,13.41094,52.50374,A
+900016201,U Schönleinstr. (Berlin),U8,13.42191,52.49334,A
+900079202,U Boddinstr. (Berlin),U8,13.42578,52.47974,A
+900079201,U Leinestr. (Berlin),U8,13.4284,52.47288,A
+900079221,S+U Hermannstr. (Berlin),U8,13.4313,52.46755,B
+900009201,U Nauener Platz (Berlin),U9,13.36736,52.55152,A
+900009101,U Amrumer Str. (Berlin),U9,13.34953,52.5422,A
+900001201,S+U Westhafen (Berlin),U9,13.34384,52.53618,A
+900002201,U Birkenstr. (Berlin),U9,13.34142,52.53227,A
+900002102,Turmstr./Beusselstr. (Berlin),U9,13.32875,52.52734,A
+900003101,U Hansaplatz (Berlin),U9,13.3421,52.51809,A
+900043201,U Güntzelstr. (Berlin),U9,13.33108,52.49197,B
+900044202,S+U Bundesplatz (Berlin),U9,13.32863,52.47767,B
+900061102,U Friedrich-Wilhelm-Platz (Berlin),U9,13.32868,52.47144,B
+900061101,U Walther-Schreiber-Platz (Berlin),U9,13.32841,52.465,B
+900062203,U Schloßstr. (Berlin),U9,13.32484,52.46118,B
+900062202,S+U Rathaus Steglitz (Berlin),U9,13.32215,52.45507,B
+900110002,S Prenzlauer Allee (Berlin),S41,13.42742,52.5448,A
+900110003,S Greifswalder Str. (Berlin),S41,13.43835,52.54073,A
+900110004,S Landsberger Allee (Berlin),S41,13.45594,52.52877,A
+900110012,S Storkower Str. (Berlin),S41,13.46471,52.52387,A
+900120003,S Ostkreuz Bhf (Berlin),S41,13.46922,52.50312,A
+900190001,S Treptower Park (Berlin),S41,13.46182,52.49383,A
+900077106,S Sonnenallee (Berlin),S41,13.45599,52.47385,B
+900058101,S Südkreuz Bhf (Berlin),S41,13.36555,52.4755,A
+900054104,S Schöneberg (Berlin),S41,13.35285,52.47981,A
+900044101,S Hohenzollerndamm (Berlin),S41,13.30072,52.48834,B
+900040101,S Halensee (Berlin),S41,13.29015,52.4967,B
+900024102,S Westkreuz (Berlin),S41,13.28304,52.50115,B
+900024101,S Charlottenburg Bhf (Berlin),S41,13.30386,52.50473,B
+900026207,S Westend (Berlin),S41,13.28424,52.51861,B
+900020202,S Beusselstr. (Berlin),S41,13.3287,52.53432,A
+900084101,S Wilhelmsruh (Berlin),S1,13.36294,52.58138,B
+900085201,S Schönholz (Berlin),S1,13.38025,52.5719,A
+900130019,Wollankstr./Florastr. (Berlin),S1,13.39668,52.56649,A
+900110011,S Bornholmer Str. (Berlin),S1,13.39784,52.55476,A
+900008101,S Humboldthain (Berlin),S1,13.37873,52.54474,A
+900007104,S Nordbahnhof (Berlin),S1,13.38879,52.53167,A
+900100007,S Oranienburger Str. (Berlin),S1,13.39306,52.52516,A
+900012101,S Anhalter Bahnhof (Berlin),S1,13.38208,52.50454,A
+900060101,S Friedenau (Berlin),S1,13.34059,52.47,B
+900066102,S Botanischer Garten (Berlin),S1,13.30604,52.44755,B
+900066101,S Lichterfelde West (Berlin),S1,13.29414,52.44351,B
+900049201,S Zehlendorf (Berlin),S1,13.25922,52.43121,B
+900050301,S Mexikoplatz (Berlin),S1,13.23206,52.43716,C
+900050355,S Schlachtensee (Berlin),S1,13.21399,52.4398,C
+900052201,S Nikolassee (Berlin),S1,13.1933,52.43121,C
+900053301,S Wannsee Bhf (Berlin),S1,13.17893,52.42173,C
+900030202,S Stresow (Berlin),S3,13.2091,52.53197,B
+900025424,S Pichelsberg (Berlin),S3,13.22826,52.50993,B
+900025321,S Olympiastadion (Berlin),S3,13.24111,52.51114,B
+900026105,S Heerstr. (Berlin),S3,13.25844,52.5085,B
+900025423,S Messe Süd (Berlin),S3,13.27045,52.49877,B
+900024203,S Savignyplatz (Berlin),S3,13.319,52.50522,B
+900003103,S Tiergarten (Berlin),S3,13.33624,52.51396,A
+900003102,S Bellevue (Berlin),S3,13.3471,52.51995,A
+900100002,S Hackescher Markt (Berlin),S3,13.40236,52.5226,A
+900120005,S Ostbahnhof (Berlin),S3,13.43509,52.51033,A
+900162001,S Karlshorst (Berlin),S3,13.52585,52.48111,B
+900180001,S Köpenick (Berlin),S3,13.57955,52.45869,B
+900310399,"Erkner, Berliner Str.",S3,13.74229,52.42803,C
+900048101,S Grunewald (Berlin),S7,13.26195,52.48868,B
+900171003,S Springpfuhl (Berlin),S7,13.53687,52.52615,B
+900170001,S Marzahn (Berlin),S7,13.54152,52.54327,B
+900170004,S Ahrensfelde Bhf (Berlin),S7,13.56565,52.57133,B
+900135001,S Buch (Berlin),S2,13.49237,52.6363,B
+900143001,S Karow Bhf (Berlin),S2,13.47008,52.61575,B
+900142001,S Blankenburg (Berlin),S2,13.44297,52.59107,B
+900058102,S Priesterweg (Berlin),S2,13.35603,52.45924,B
+900063452,S Südende (Berlin),S2,13.35408,52.4489,B
+900067221,S Lankwitz (Berlin),S2,13.34276,52.43903,B
+900064301,S Lichterfelde Ost Bhf (Berlin),S2,13.32775,52.4293,B
+900074201,S Lichtenrade (Berlin),S2,13.39641,52.38716,B
+900133011,Blankenfelde Kirche (Berlin),S2,13.39085,52.61812,B
+900091103,Heiligenseestr./Hennigsdorfer Str. (Berlin),S25,13.21716,52.61131,C
+900089303,S Tegel (Berlin),S25,13.28869,52.5888,B
+900220114,S Teltow Stadt,S25,13.27603,52.39718,C
+900094101,S Waidmannslust (Berlin),S26,13.32055,52.60682,B
+900171001,S Biesdorf (Berlin),S5,13.55503,52.51306,B
+900175002,S Kaulsdorf (Berlin),S5,13.58903,52.51212,B
+900176001,S Mahlsdorf Bhf (Berlin),S5,13.61069,52.51204,B
+900320100,"Neuenhagen (b Berlin), Hoppegartener Str.",S5,13.68436,52.51771,C
+900200024,"Hohen Neuendorf, Berliner Str.",S8,13.28459,52.66421,C
+900192001,S Schöneweide Bhf (Berlin),S8,13.51015,52.45461,B
+900186001,S Grünau (Berlin),S8,13.57402,52.41271,C
+900185500,Zeuthener Weg (Berlin),S8,13.64708,52.34258,C
+900260005,S Schönefeld (bei Berlin),S9,13.51304,52.3909,C
+900077155,S Köllnische Heide (Berlin),S45,13.46753,52.46916,B
+900191001,S Baumschulenweg (Berlin),S45,13.4895,52.46758,B
+900193002,S Adlershof (Berlin),S46,13.54055,52.4351,B
+900180003,S Spindlersfeld (Berlin),S47,13.5627,52.44594,B
+900151001,S Wartenberg (Berlin),S75,13.50423,52.57327,B

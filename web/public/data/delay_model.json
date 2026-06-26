@@ -1,0 +1,1 @@
+{"features": ["precip_mm", "wind_kmh", "freeze", "peak", "sbahn"], "coef": [0.8979, 0.0599, 2.2169, 1.8135, 0.8077], "intercept": 1.5157, "r2": 0.915}
